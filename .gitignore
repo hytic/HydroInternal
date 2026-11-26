@@ -1,0 +1,13 @@
+# Build output
+bin/
+obj/
+x64/
+*.log
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Dumper-7 SDK - generated from the game, ~53 MB, re-dump per game version (see README)
+SDK/
